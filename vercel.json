@@ -12,6 +12,101 @@
           "value": "tbd.ong"
         }
       ]
+    },
+    {
+      "source": "/",
+      "destination": "https://dming.si",
+      "permanent": true
+    },
+    {
+      "source": "/about",
+      "destination": "https://dming.si/about",
+      "permanent": true
+    },
+    {
+      "source": "/posts",
+      "destination": "https://dming.si/posts",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/2024-04-13-investment-principles-2024",
+      "destination": "https://dming.si/posts/2024/2024-04-13-investment-principles-2024",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/2024-04-30-mingdom-moment-20240430",
+      "destination": "https://dming.si/posts/2024/2024-04-30-mingdom-moment-20240430",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/2024-05-02-mingdom-capital-may-2024-update",
+      "destination": "https://dming.si/posts/2024/2024-05-02-mingdom-capital-may-2024-update",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/2024-06-03-mingdom-capital-june-2024-update",
+      "destination": "https://dming.si/posts/2024/2024-06-03-mingdom-capital-june-2024-update",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2024/2024-09-28-mingdom-capital-2024-q3-update",
+      "destination": "https://dming.si/posts/2024/2024-09-28-mingdom-capital-2024-q3-update",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/2025-02-02-mingdom-capital-2025-portfolio-update",
+      "destination": "https://dming.si/posts/2025/2025-02-02-mingdom-capital-2025-portfolio-update",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/2025-03-31-mingdom-capital-2025-q1-update",
+      "destination": "https://dming.si/posts/2025/2025-03-31-mingdom-capital-2025-q1-update",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/2025-07-10-mingdom-capital-2025-q2-update",
+      "destination": "https://dming.si/posts/2025/2025-07-10-mingdom-capital-2025-q2-update",
+      "permanent": true
+    },
+    {
+      "source": "/posts/2025/2025-10-05-mingdom-capital-2025-q3-update",
+      "destination": "https://dming.si/posts/2025/2025-10-05-mingdom-capital-2025-q3-update",
+      "permanent": true
+    },
+    {
+      "source": "/posts/20201101-wealth-financial-freedom",
+      "destination": "https://dming.si/posts/20201101-wealth-financial-freedom",
+      "permanent": true
+    },
+    {
+      "source": "/posts/annual-review-first-year-of-retirement",
+      "destination": "https://dming.si/posts/annual-review-first-year-of-retirement",
+      "permanent": true
+    },
+    {
+      "source": "/posts/life-update-1-month-after-my-retirement",
+      "destination": "https://dming.si/posts/life-update-1-month-after-my-retirement",
+      "permanent": true
+    },
+    {
+      "source": "/posts/mingdom-moment-20200927",
+      "destination": "https://dming.si/posts/mingdom-moment-20200927",
+      "permanent": true
+    },
+    {
+      "source": "/search",
+      "destination": "https://dming.si/search",
+      "permanent": true
+    },
+    {
+      "source": "/rss.xml",
+      "destination": "https://dming.si/rss.xml",
+      "permanent": true
+    },
+    {
+      "source": "/posts.json",
+      "destination": "https://dming.si/posts.json",
+      "permanent": true
     }
   ],
   "headers": [
